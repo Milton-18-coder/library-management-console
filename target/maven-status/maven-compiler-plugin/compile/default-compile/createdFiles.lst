@@ -1,0 +1,13 @@
+Library\Model\Book.class
+Library\Model\Author.class
+Library\transaction\Return.class
+Library\Database\MigrationTool.class
+Library\Model\Person.class
+Library\Model\Publisher.class
+Library\Database\DatabaseConnection.class
+Library\transaction\Issue.class
+Library\Main\MainApp.class
+Library\Model\Member.class
+Library\Database\ViewDatabase.class
+Library\Model\Librarian.class
+Library\LibrarySerivice\LibraryService.class
